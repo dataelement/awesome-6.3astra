@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-现收录 32 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 35 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -38,9 +38,11 @@
 
 | | |
 | --- | --- |
-| [观看作者原始演示](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)<br>**[乡村场景](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)** · 3D<br>作者用 Astra 6.3 Max 重做了此前的乡村场景，发布了新演示和项目路径。<br>[作者提供的代码](https://github.com/octopus7/AstraEffort/tree/main/Astra63/rustgame) | [观看作者原始演示](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)<br>**[单图变 3D 步行动画](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)** · 3D 动画<br>一位 Unity 开发者发布了自己的渲染作品：从一张图生成 3D 角色步行动画，并配上音效。 |
+| [观看作者原始演示](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)<br>**[乡村场景](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)** · 3D<br>作者用 Astra 6.3 Max 重做了此前的乡村场景，发布了新演示和项目路径。<br>[作者提供的代码](https://github.com/octopus7/AstraEffort/tree/main/Astra63/rustgame) · [制作记录](https://github.com/octopus7/AstraEffort/blob/main/Astra63/rustgame/docs/PROMPTS.md#english) | [观看作者原始演示](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)<br>**[单图变 3D 步行动画](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)** · 3D 动画<br>一位 Unity 开发者发布了自己的渲染作品：从一张图生成 3D 角色步行动画，并配上音效。 |
 | [<img src="https://i.ytimg.com/vi/YKcLk_Ly9E4/hqdefault.jpg" width="390" loading="lazy" alt="封面上的游戏">](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)<br>**[封面上的游戏](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)** · 网页游戏<br>作者从旧版《洛克人》盒绘出发，做了一款以 Vern Hollis 为主角的原创网页游戏。<br>[试玩](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html) | |
 | [<img src="https://i.ytimg.com/vi/9Po8TjqUbg8/hqdefault.jpg" width="390" loading="lazy" alt="Astra Boy：空中赛道">](https://x.com/fal/status/2131547952401309803)<br>**[Astra Boy：空中赛道](https://x.com/fal/status/2131547952401309803)** · 网页游戏<br>fal 展示用 Codex 和 fal MCP 生成概念图，再在 Blender 中建模、绑定并制作角色动画。试玩版可飞越八道光门。<br>[试玩](https://astraboy-sky-circuit.vercel.app/) | [观看作者原始演示（含快速闪烁）](https://www.reddit.com/r/OpenAI/comments/1yit6ab/mr_astra_created_in_5_minutes_using_astra_63s/)<br>**[Mr. Astra](https://www.reddit.com/r/OpenAI/comments/1yit6ab/mr_astra_created_in_5_minutes_using_astra_63s/)** · 动画短片<br>作者称用 Work 模式和云端 Blender 制作 32 秒短片，反复生成后让模型剪合，全程约 10 分钟，未在外部编辑。 |
+| [查看源码](https://github.com/kuurenu/pelican-bike-astra63)<br>**[鹈鹕邮差：珊瑚岛](https://github.com/kuurenu/pelican-bike-astra63)** · 网页游戏<br>Three.js 自行车游戏：一圈 502 米，收集 12 封信。作者披露使用 GPT‑6.3 Astra Max，并公开了源码、提示词和浏览器检查。 | [<img src="https://raw.githubusercontent.com/akashp1712/astra-voice-eval/main/assets/eval-dimensions.png" width="390" loading="lazy" alt="听录音做客服质检">](https://github.com/akashp1712/astra-voice-eval)<br>**[听录音做客服质检](https://github.com/akashp1712/astra-voice-eval)** · 开发工具<br>用录音识别抢话、冷场和语气问题，并输出时间码。内置示例报告为预置内容，不调用 API。 |
+| [<img src="https://i.ytimg.com/vi/KBvXCKVskD0/hqdefault.jpg" width="390" loading="lazy" alt="唱片机广告：Astra 对比 Fable">](https://www.youtube.com/watch?v=KBvXCKVskD0&t=270s)<br>**[唱片机广告：Astra 对比 Fable](https://www.youtube.com/watch?v=KBvXCKVskD0&t=270s)** · Blender<br>从 4:30 看 Lukas Margerie 为虚构唱片机品牌做的 15 秒短片对照；链接直达他的实测，不是前面的发布回顾。 | |
 
 ## 热度榜
 
