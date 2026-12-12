@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-现收录 44 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 45 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -48,6 +48,7 @@
 | [<img src="https://games.tslop.org/slopwater/thumb.webp" width="390" loading="lazy" alt="Slopwater：潜艇探索">](https://x.com/theo/status/2131472985521607127)<br>**[Slopwater：潜艇探索](https://x.com/theo/status/2131472985521607127)** · 网页游戏<br>Theo 用 Astra 6.3 做的潜艇探索游戏，延续了此前 Fishslop 的实验。<br>[试玩](https://games.tslop.org/slopwater/) |  [<img src="https://news.sulat.com/wp-content/uploads/2026/12/codex-persistent-mode-camera-parts-labelled.jpg" width="390" loading="lazy" alt="可操作的 3D 旁轴相机">](https://news.sulat.com/2026/12/12/astra-vibe-check/#prototyping-in-codex)<br>**[可操作的 3D 旁轴相机](https://news.sulat.com/2026/12/12/astra-vibe-check/#prototyping-in-codex)** · 交互原型<br>JP Caparas 的原创 Codex 实测。25 分钟持续模式原型带可开合后盖、可调光圈和连动的快门计数器；同页展示约两分钟的普通模式版本。 |
 | [<img src="https://kingy.ai/wp-content/uploads/astra-mothlight-20261211-e05cd5c3e6/view-1.jpg" width="390" loading="lazy" alt="Mothlight 网页跳台游戏">](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight)<br>**[Mothlight：三个可试玩版本](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight)** · 网页游戏<br>Kingy Labs 用 Codex 的 GPT-6.3 Astra High 按同一需求独立生成三版，每版不到 11 分钟。作者修正了测试逻辑，未改游戏代码，三版均通过 17 项检查。 | |
 | [<img src="https://news.sulat.com/wp-content/uploads/2026/12/codex-gpt-6-3-astra-replay-desk-desktop.png" width="390" loading="lazy" alt="Replay Desk：录像复盘教练">](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#replay-desk-a-coach-that-watches-video)<br>**[Replay Desk：录像复盘教练](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#replay-desk-a-coach-that-watches-video)** · 原型实测<br>将游戏录像变成可点击跳转的复盘时间轴。作者的实测识别出两次拾取，分别在第 6.2 秒和 13.7 秒。 | [<img src="https://news.sulat.com/wp-content/uploads/2026/12/laravel-ai-sdk-gpt-6-3-astra-ferry-desk-desktop.png" width="390" loading="lazy" alt="Ferry Desk：客诉录音分析">](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#ferry-desk-a-laravel-app-that-listens)<br>**[Ferry Desk：客诉录音分析](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#ferry-desk-a-laravel-app-that-listens)** · 原型实测<br>Laravel 原型将客诉录音转成结构化报告。它找对了样本里的两次提示音，但还报出一次作者未能核实的声音。 |
+| [<img src="https://news.sulat.com/wp-content/uploads/2026/12/codex-gpt-6-3-astra-tide-table-desktop.png" width="390" loading="lazy" alt="Tide Table：互动港口潮汐图">](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#tide-table)<br>**[Tide Table：互动港口潮汐图](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#tide-table)** · 原型实测<br>Codex 生成 16 KB 单文件应用，用拖动时间轴同步虚构港口的水位和帆船。作者复核了滑块和 390 像素布局。 | |
 
 ## 热度榜
 
