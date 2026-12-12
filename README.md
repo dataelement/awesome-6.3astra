@@ -4,7 +4,7 @@
 
 **A live, continuously updated collection of GPT‑6.3 Astra demos.** We add noteworthy examples as we find them during launch week.
 
-The first edition includes 28 sourced demos and pre-launch examples, with an emphasis on original X posts. Independent, link-only, and not a benchmark.
+The collection includes 30 sourced demos and pre-launch examples, with an emphasis on original X posts. Independent, link-only, and not a benchmark.
 
 [Official launch](https://openai.com/index/introducing-gpt-6-3-astra/) · [Search on X](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -23,7 +23,7 @@ Click a preview to open the original post or demo. Previews use creators’ scre
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="390" loading="lazy" alt="One-prompt Persistent-mode build">](https://x.com/skirano/status/2131468244158726622)<br>**[One-prompt Persistent-mode build](https://x.com/skirano/status/2131468244158726622)** · Persistent mode<br>Creator reports a single prompt running in Persistent mode for over 24 hours; see original for output.| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF.jpg" width="390" loading="lazy" alt="Early tester's game">](https://x.com/vraserx/status/2131466276329455851)<br>**[Early tester's game](https://x.com/vraserx/status/2131466276329455851)** · Game<br>Early tester showcases a game they built; no independent evaluation.|
 | [<img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/tennis-rally-poster.f11a8165.webp" width="390" loading="lazy" alt="3D trajectory from a tennis rally">](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)<br>**[3D trajectory from a tennis rally](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)** · Video analysis<br>Uses racket audio and movement in synthetic tennis footage to estimate the 3D path and overhead view.| [<img src="https://pocket.openai.chatgpt.site/assets/pocket-blueprint-796af200fb05.jpg" width="390" loading="lazy" alt="Pocket Arcade handheld">](https://openai.com/index/introducing-gpt-6-3-astra/)<br>**[Pocket Arcade handheld](https://openai.com/index/introducing-gpt-6-3-astra/)** · Engineering<br>Handheld project featured in the release, which also links its project site.<br>[Source](https://pocket.openai.chatgpt.site/) |
 | [<img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/b6781a03-8322-4fd7-a9bd-4f91a7b61674.d393599c.webp" width="390" loading="lazy" alt="3D model to 2D technical drawing">](https://openai.com/index/introducing-gpt-6-3-astra/)<br>**[3D model to 2D technical drawing](https://openai.com/index/introducing-gpt-6-3-astra/)** · Engineering<br>Mechanical engineering example; not manufacturing validation.| [<img src="https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg" width="390" loading="lazy" alt="Ramp physics puzzle">](https://www.youtube.com/watch?v=w8gtRpm40QA)<br>**[Ramp physics puzzle](https://www.youtube.com/watch?v=w8gtRpm40QA)** · Eval<br>Anton Biryukov's physics puzzle tests how models try and revise; video published by OpenAI.|
-| [<img src="https://i.ytimg.com/vi/U24X6HmpkJo/hqdefault.jpg" width="390" loading="lazy" alt="Underwater recording to playable game">](https://www.youtube.com/watch?v=U24X6HmpkJo)<br>**[Underwater recording to playable game](https://www.youtube.com/watch?v=U24X6HmpkJo)** · Game<br>Creator uses underwater footage and the launch video as inputs and demonstrates a playable result.| [<img src="https://vienote-robot-vision.pottedorchid128.chatgpt.site/after.png" width="390" loading="lazy" alt="Vienote note redesign and comparison site">](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)<br>**[Vienote note redesign and comparison site](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)** · Coding<br>Author shares a 6.2 vs 6.3 before/after; anecdotal, not a benchmark.|
+|  |  [<img src="https://vienote-robot-vision.pottedorchid128.chatgpt.site/after.png" width="390" loading="lazy" alt="Vienote note redesign and comparison site">](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)<br>**[Vienote note redesign and comparison site](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)** · Coding<br>Author shares a 6.2 vs 6.3 before/after; anecdotal, not a benchmark. |
 
 **No public artifact image found**
 
@@ -31,6 +31,15 @@ Click a preview to open the original post or demo. Previews use creators’ scre
 - **[Rec-league basketball analysis](https://x.com/ericlim/status/2131471088286941203)** · Video analysis<br>Creator describes getting tactical feedback from game footage.
 - **[Game shader porting](https://openai.com/index/introducing-gpt-6-3-astra/)** · Coding<br>Early tester built a DirectX/Vulkan-to-Metal shader translation tool.
 - **[Fin Voice pronunciation QA](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)** · Business<br>Partner reports 204/215 agreement with humans in a two-choice test; not a general speech-accuracy claim.
+
+### Newly added
+
+First-party posts with distinct artifacts; model version as reported by the creator.
+
+| | |
+| --- | --- |
+| [<img src="https://external-preview.redd.it/astra-6-3-max-rural-village-v0-cnVweTdzZGxmMDdpMUNE4EZc3LWcx9YmpvQT8u9lC7z7MAZJvQy4q2ynLuH1.png?auto=webp&amp;crop=smart&amp;format=pjpg&amp;s=a1d39416aa42b83f5591bd067d46d814d7db6cdb&amp;width=640" width="390" loading="lazy" alt="Rural Village">](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)<br>**[Rural Village](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)** · 3D<br>The creator rebuilt an earlier village scene with Astra 6.3 Max and posted a new video alongside the project path.<br>[Code linked by creator](https://github.com/octopus7/AstraEffort/tree/main/Astra63/rustgame) | [<img src="https://external-preview.redd.it/i-think-we-are-actually-cooked-this-time-v0-a2pvaTV2bGZ5MDdpMdAtPs76PmIvBSmRSVr3jp3MLIUi-OXIG2F-FtFlid16.jpeg?auto=webp&amp;crop=smart&amp;format=pjpg&amp;s=56754519ce5cea1ca22df85b3e435bfbcbcc2a23&amp;width=640" width="390" loading="lazy" alt="A walking character from one image">](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)<br>**[A walking character from one image](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)** · 3D animation<br>A Unity developer shared their own render, turning one image into a walking 3D character with generated sound effects. |
+| [<img src="https://i.ytimg.com/vi/YKcLk_Ly9E4/hqdefault.jpg" width="390" loading="lazy" alt="The Game the Box Promised">](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)<br>**[The Game the Box Promised](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)** · Browser game<br>A creator used an old Mega Man box illustration as the brief for an original browser game featuring Vern Hollis.<br>[Play](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html) | |
 
 ## Popularity
 
@@ -42,7 +51,7 @@ Snapshot collected **2026-12-12 UTC**. Rankings use original-post views within e
 |---:|---|---:|
 | 1 | [Launch film](https://www.youtube.com/watch?v=i-dwTuumiPA) | 5,065 |
 | 2 | [Ramp physics puzzle](https://www.youtube.com/watch?v=w8gtRpm40QA) | 1,641 |
-| 3 | [Underwater recording to playable game](https://www.youtube.com/watch?v=U24X6HmpkJo) | 535 |
+
 
 ## Pre-launch archive
 

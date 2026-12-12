@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-首版收录 28 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 30 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -23,7 +23,7 @@
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="390" loading="lazy" alt="单提示词长程创作">](https://x.com/skirano/status/2131468244158726622)<br>**[单提示词长程创作](https://x.com/skirano/status/2131468244158726622)** · 长任务<br>作者称 Persistent 模式运行超过 24 小时；具体产物看原帖。| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF.jpg" width="390" loading="lazy" alt="早期测试者制作的游戏">](https://x.com/vraserx/status/2131466276329455851)<br>**[早期测试者制作的游戏](https://x.com/vraserx/status/2131466276329455851)** · 游戏<br>早期体验者展示自制游戏；未作独立评测。|
 | [<img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/tennis-rally-poster.f11a8165.webp" width="390" loading="lazy" alt="网球来回球的三维轨迹">](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)<br>**[网球来回球的三维轨迹](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)** · 视频分析<br>从合成网球视频的击球声和运动推断球路，并生成俯视图。| [<img src="https://pocket.openai.chatgpt.site/assets/pocket-blueprint-796af200fb05.jpg" width="390" loading="lazy" alt="Pocket Arcade 掌机">](https://openai.com/index/introducing-gpt-6-3-astra/)<br>**[Pocket Arcade 掌机](https://openai.com/index/introducing-gpt-6-3-astra/)** · 工程<br>发布页展示的掌机项目；项目站由发布页链接。<br>[素材](https://pocket.openai.chatgpt.site/) |
 | [<img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/b6781a03-8322-4fd7-a9bd-4f91a7b61674.d393599c.webp" width="390" loading="lazy" alt="三维模型转二维工程图">](https://openai.com/index/introducing-gpt-6-3-astra/)<br>**[三维模型转二维工程图](https://openai.com/index/introducing-gpt-6-3-astra/)** · 工程<br>机械工程示例，不代表通过制造验收。| [<img src="https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg" width="390" loading="lazy" alt="Ramp 物理谜题">](https://www.youtube.com/watch?v=w8gtRpm40QA)<br>**[Ramp 物理谜题](https://www.youtube.com/watch?v=w8gtRpm40QA)** · 游戏<br>Anton Biryukov 用物理谜题考察模型如何尝试与纠错，由 OpenAI 发布。|
-| [<img src="https://i.ytimg.com/vi/U24X6HmpkJo/hqdefault.jpg" width="390" loading="lazy" alt="水下录像变游戏">](https://www.youtube.com/watch?v=U24X6HmpkJo)<br>**[水下录像变游戏](https://www.youtube.com/watch?v=U24X6HmpkJo)** · 游戏<br>创作者把水下录像与发布视频作为输入，演示可玩产物。| [<img src="https://vienote-robot-vision.pottedorchid128.chatgpt.site/after.png" width="390" loading="lazy" alt="Vienote 笔记改版与对照站">](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)<br>**[Vienote 笔记改版与对照站](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)** · 前端<br>作者分享 6.2 和 6.3 的前后对照；单人体验，不是基准。|
+|  |  [<img src="https://vienote-robot-vision.pottedorchid128.chatgpt.site/after.png" width="390" loading="lazy" alt="Vienote 笔记改版与对照站">](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)<br>**[Vienote 笔记改版与对照站](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)** · 前端<br>作者分享 6.2 和 6.3 的前后对照；单人体验，不是基准。 |
 
 **暂无公开作品画面**
 
@@ -31,6 +31,15 @@
 - **[业余篮球录像分析](https://x.com/ericlim/status/2131471088286941203)** · 视频分析<br>从比赛录像给出场上建议；作者自述。
 - **[游戏着色器移植](https://openai.com/index/introducing-gpt-6-3-astra/)** · 编程<br>早期测试者构建 DirectX/Vulkan 到 Metal 的着色器转换工具。
 - **[Fin Voice 发音质检](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)** · 企业<br>合作方称二选一测试中 215 段音频有 204 段与人工判断一致，并非通用语音准确率。
+
+### 最新收录
+
+作者原帖含各自独立作品；模型版本按作者披露。
+
+| | |
+| --- | --- |
+| [<img src="https://external-preview.redd.it/astra-6-3-max-rural-village-v0-cnVweTdzZGxmMDdpMUNE4EZc3LWcx9YmpvQT8u9lC7z7MAZJvQy4q2ynLuH1.png?auto=webp&amp;crop=smart&amp;format=pjpg&amp;s=a1d39416aa42b83f5591bd067d46d814d7db6cdb&amp;width=640" width="390" loading="lazy" alt="乡村场景">](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)<br>**[乡村场景](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)** · 3D<br>作者用 Astra 6.3 Max 重做了此前的乡村场景，发布了新演示和项目路径。<br>[作者提供的代码](https://github.com/octopus7/AstraEffort/tree/main/Astra63/rustgame) | [<img src="https://external-preview.redd.it/i-think-we-are-actually-cooked-this-time-v0-a2pvaTV2bGZ5MDdpMdAtPs76PmIvBSmRSVr3jp3MLIUi-OXIG2F-FtFlid16.jpeg?auto=webp&amp;crop=smart&amp;format=pjpg&amp;s=56754519ce5cea1ca22df85b3e435bfbcbcc2a23&amp;width=640" width="390" loading="lazy" alt="单图变 3D 步行动画">](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)<br>**[单图变 3D 步行动画](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)** · 3D 动画<br>一位 Unity 开发者发布了自己的渲染作品：从一张图生成 3D 角色步行动画，并配上音效。 |
+| [<img src="https://i.ytimg.com/vi/YKcLk_Ly9E4/hqdefault.jpg" width="390" loading="lazy" alt="封面上的游戏">](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)<br>**[封面上的游戏](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)** · 网页游戏<br>作者从旧版《洛克人》盒绘出发，做了一款以 Vern Hollis 为主角的原创网页游戏。<br>[试玩](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html) | |
 
 ## 热度榜
 
@@ -42,7 +51,7 @@
 |---:|---|---:|
 | 1 | [Launch film](https://www.youtube.com/watch?v=i-dwTuumiPA) | 5,065 |
 | 2 | [Ramp physics puzzle](https://www.youtube.com/watch?v=w8gtRpm40QA) | 1,641 |
-| 3 | [Underwater recording to playable game](https://www.youtube.com/watch?v=U24X6HmpkJo) | 535 |
+
 
 ## 发布前
 
