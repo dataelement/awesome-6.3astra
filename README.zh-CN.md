@@ -1,0 +1,75 @@
+# Awesome GPT‑6.3 Astra
+
+[English](README.md) · **简体中文**
+
+**这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
+
+首版收录 28 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+
+[OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
+
+## 正式案例目录
+
+官方案例来自 OpenAI 发布或合作方材料。创作者标签表示作者自述，不表示我们独立复跑了构建。没有可比 X 数据的条目不参加 X 榜。  
+
+点击预览图可打开原帖或演示。配图来自作者截图、视频封面或官方演示；暂无公开作品图的案例另列。
+
+| | |
+| --- | --- |
+| [<img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="390" loading="lazy" alt="OpenAI 发布短片">](https://x.com/OpenAI/status/2131466959531442389)<br>**[OpenAI 发布短片](https://x.com/OpenAI/status/2131466959531442389)** · 视频<br>OpenAI 用模型完成的发布短片。<br>[素材](https://www.youtube.com/watch?v=i-dwTuumiPA) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg" width="390" loading="lazy" alt="拆除模拟游戏">](https://x.com/mattshumer_/status/2131474253505573013)<br>**[拆除模拟游戏](https://x.com/mattshumer_/status/2131474253505573013)** · 游戏<br>作者展示一次提示生成的可玩游戏，试玩入口见原帖。|
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg" width="390" loading="lazy" alt="Sutro Baths 历史复原">](https://x.com/sharifshameem/status/2131470229683548483)<br>**[Sutro Baths 历史复原](https://x.com/sharifshameem/status/2131470229683548483)** · 3D<br>用历史图纸、旧照片复原旧金山浴场。| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg" width="390" loading="lazy" alt="伦敦水晶宫复原">](https://x.com/dimillian/status/2131468152685121921)<br>**[伦敦水晶宫复原](https://x.com/dimillian/status/2131468152685121921)** · 3D<br>用 Blender 复原伦敦水晶宫；创作者发布的演示。|
+| [<img src="https://pbs.twimg.com/media/HZR-vOjXwAAdYFE.jpg?name=orig" width="390" loading="lazy" alt="Starling: The Long Way Home">](https://x.com/mweinbach/status/2131467878016700430)<br>**[Starling: The Long Way Home](https://x.com/mweinbach/status/2131467878016700430)** · 短片<br>作者披露使用 Codex Persistent、Colab GPU 渲染、Gemini API 配音；不是纯视频模型直出。| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg" width="390" loading="lazy" alt="梅西进球战术复盘">](https://x.com/themoustafa_/status/2131471102853722370)<br>**[梅西进球战术复盘](https://x.com/themoustafa_/status/2131471102853722370)** · 视频分析<br>输入进球片段，输出含箭头和旁白的防守复盘；作者称约 30 分钟。|
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131103436267773952/img/RbM_9qSjcuyO2ssi.jpg" width="390" loading="lazy" alt="HyperFrames 对话内视频编辑">](https://x.com/HyperFrames_/status/2131103772692939169)<br>**[HyperFrames 对话内视频编辑](https://x.com/HyperFrames_/status/2131103772692939169)** · 视频<br>厂商展示基于 Astra 的插件，包含字幕、素材剪辑与特效。| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131436428605198336/img/kYxlD5ST4DNXvo7y.jpg" width="390" loading="lazy" alt="单提示词 Blender 场景">](https://x.com/spac89/status/2131464290754330979)<br>**[单提示词 Blender 场景](https://x.com/spac89/status/2131464290754330979)** · 3D<br>第一方作者分享 Blender 试用，未核实复现。|
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="390" loading="lazy" alt="单提示词长程创作">](https://x.com/skirano/status/2131468244158726622)<br>**[单提示词长程创作](https://x.com/skirano/status/2131468244158726622)** · 长任务<br>作者称 Persistent 模式运行超过 24 小时；具体产物看原帖。| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131466002604933120/img/6P1ZXNxF5bkNcnhF.jpg" width="390" loading="lazy" alt="早期测试者制作的游戏">](https://x.com/vraserx/status/2131466276329455851)<br>**[早期测试者制作的游戏](https://x.com/vraserx/status/2131466276329455851)** · 游戏<br>早期体验者展示自制游戏；未作独立评测。|
+| [<img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/tennis-rally-poster.f11a8165.webp" width="390" loading="lazy" alt="网球来回球的三维轨迹">](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)<br>**[网球来回球的三维轨迹](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)** · 视频分析<br>从合成网球视频的击球声和运动推断球路，并生成俯视图。| [<img src="https://pocket.openai.chatgpt.site/assets/pocket-blueprint-796af200fb05.jpg" width="390" loading="lazy" alt="Pocket Arcade 掌机">](https://openai.com/index/introducing-gpt-6-3-astra/)<br>**[Pocket Arcade 掌机](https://openai.com/index/introducing-gpt-6-3-astra/)** · 工程<br>发布页展示的掌机项目；项目站由发布页链接。<br>[素材](https://pocket.openai.chatgpt.site/) |
+| [<img src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/b6781a03-8322-4fd7-a9bd-4f91a7b61674.d393599c.webp" width="390" loading="lazy" alt="三维模型转二维工程图">](https://openai.com/index/introducing-gpt-6-3-astra/)<br>**[三维模型转二维工程图](https://openai.com/index/introducing-gpt-6-3-astra/)** · 工程<br>机械工程示例，不代表通过制造验收。| [<img src="https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg" width="390" loading="lazy" alt="Ramp 物理谜题">](https://www.youtube.com/watch?v=w8gtRpm40QA)<br>**[Ramp 物理谜题](https://www.youtube.com/watch?v=w8gtRpm40QA)** · 游戏<br>Anton Biryukov 用物理谜题考察模型如何尝试与纠错，由 OpenAI 发布。|
+| [<img src="https://i.ytimg.com/vi/U24X6HmpkJo/hqdefault.jpg" width="390" loading="lazy" alt="水下录像变游戏">](https://www.youtube.com/watch?v=U24X6HmpkJo)<br>**[水下录像变游戏](https://www.youtube.com/watch?v=U24X6HmpkJo)** · 游戏<br>创作者把水下录像与发布视频作为输入，演示可玩产物。| [<img src="https://vienote-robot-vision.pottedorchid128.chatgpt.site/after.png" width="390" loading="lazy" alt="Vienote 笔记改版与对照站">](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)<br>**[Vienote 笔记改版与对照站](https://www.reddit.com/r/codex/comments/1yilbbd/first_impressions_of_astra_63/)** · 前端<br>作者分享 6.2 和 6.3 的前后对照；单人体验，不是基准。|
+
+**暂无公开作品画面**
+
+- **[白板讲解 → 可交互原型](https://x.com/trq212/status/2131482656366121032)** · 原型<br>从手绘界面和口述流程视频生成原型。
+- **[业余篮球录像分析](https://x.com/ericlim/status/2131471088286941203)** · 视频分析<br>从比赛录像给出场上建议；作者自述。
+- **[游戏着色器移植](https://openai.com/index/introducing-gpt-6-3-astra/)** · 编程<br>早期测试者构建 DirectX/Vulkan 到 Metal 的着色器转换工具。
+- **[Fin Voice 发音质检](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)** · 企业<br>合作方称二选一测试中 215 段音频有 204 段与人工判断一致，并非通用语音准确率。
+
+## 热度榜
+
+采集时间：**2026-12-12 UTC**。按各平台原帖浏览量降序；X 使用不同时点的历史快照，不是实时排名。缺失不计零，不合计转载互动。
+
+### YouTube · 有浏览量的演示
+
+| # | 视频 | YouTube views |
+|---:|---|---:|
+| 1 | [Launch film](https://www.youtube.com/watch?v=i-dwTuumiPA) | 5,065 |
+| 2 | [Ramp physics puzzle](https://www.youtube.com/watch?v=w8gtRpm40QA) | 1,641 |
+| 3 | [Underwater recording to playable game](https://www.youtube.com/watch?v=U24X6HmpkJo) | 535 |
+
+## 发布前
+
+这些作品值得看，但后续正式发布不能倒推当时的路由。
+
+| | |
+| --- | --- |
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2129369366990872576/img/u9z17X6qN7q72HCV.jpg" width="390" loading="lazy" alt="发布前双模型输出对比">](https://x.com/N1njaCodex/status/2129369655806713966)<br>**[发布前双模型输出对比](https://x.com/N1njaCodex/status/2129369655806713966)** · 对比<br>两个模型标签都不能由该帖验证。<br>[素材](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129257434007158784/img/g-mLaeFcUyXCwV7y.jpg" width="390" loading="lazy" alt="《天气之子》场景">](https://x.com/mylesBaiM/status/2129258230702583829)<br>**[《天气之子》场景](https://x.com/mylesBaiM/status/2129258230702583829)** · 3D<br>同提示词场景对照；作者自述灰测。<br>[素材](https://teapaw.org/mylesBaiM/status/2129258230702583829) |
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2129237750255902720/img/YZn84f-kHuJBaSRp.jpg" width="390" loading="lazy" alt="风暴海难动画">](https://x.com/VeknQAQ/status/2129237918854303820)<br>**[风暴海难动画](https://x.com/VeknQAQ/status/2129237918854303820)** · 3D<br>作者称代码生成海难片段，模型无独立证据。<br>[素材](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129299442041782273/img/OME3xfwvgUxE4MV8.jpg" width="390" loading="lazy" alt="行星发动机与地下城">](https://x.com/FiniYang/status/2129403453516423182)<br>**[行星发动机与地下城](https://x.com/FiniYang/status/2129403453516423182)** · 3D<br>两档推理设置并不相同，不当作可比基准。<br>[素材](https://teapaw.org/FiniYang/status/2129403453516423182) |
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2129292702558699521/img/Il57qVeiU0esjeng.jpg" width="390" loading="lazy" alt="黑洞与库珀空间站">](https://x.com/FiniYang/status/2129293127714324836)<br>**[黑洞与库珀空间站](https://x.com/FiniYang/status/2129293127714324836)** · 3D<br>作者展示 38 秒动画和代码生成配乐。<br>[素材](https://teapaw.org/FiniYang/status/2129293127714324836) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129349512040747008/img/vQ4z98adBS11EPnY.jpg" width="390" loading="lazy" alt="冰面拉力赛">](https://x.com/cfenghub/status/2129425918217338985)<br>**[冰面拉力赛](https://x.com/cfenghub/status/2129425918217338985)** · 3D<br>车灯、雪雾和冰面倒影的同题对照。<br>[素材](https://teapaw.org/cfenghub/status/2129425918217338985) |
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2129234435404902400/img/2BUSsnwb2OFGl1rz.jpg" width="390" loading="lazy" alt="水上飞机">](https://x.com/cfenghub/status/2129356644765274295)<br>**[水上飞机](https://x.com/cfenghub/status/2129356644765274295)** · 3D<br>对比湖面倒影和晨雾；作者提示可能是动态路由。<br>[素材](https://teapaw.org/cfenghub/status/2129356644765274295) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129576405319172096/img/Y0nUuVDPhMd4SoB-.jpg" width="390" loading="lazy" alt="纯代码视觉动画">](https://x.com/chetaslua/status/2129585196194582997)<br>**[纯代码视觉动画](https://x.com/chetaslua/status/2129585196194582997)** · 3D<br>作者称画面由代码生成，声音用外部素材。|
+
+### X · 有浏览量的发布前演示
+
+**以下条目的模型归属均未独立核实。**
+
+| # | 原帖 | X views | 快照来源 |
+|---:|---|---:|---|
+| 1 | [发布前双模型输出对比](https://x.com/N1njaCodex/status/2129369655806713966) | 290,425 | [CellCog, Dec 6 15:02 UTC](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) |
+| 2 | [《天气之子》场景](https://x.com/mylesBaiM/status/2129258230702583829) | 210,055 | [X mirror](https://teapaw.org/mylesBaiM/status/2129258230702583829) |
+| 3 | [风暴海难动画](https://x.com/VeknQAQ/status/2129237918854303820) | 164,822 | [CellCog, Dec 6 snapshot](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) |
+| 4 | [行星发动机与地下城](https://x.com/FiniYang/status/2129403453516423182) | 53,755 | [X mirror](https://teapaw.org/FiniYang/status/2129403453516423182) |
+| 5 | [黑洞与库珀空间站](https://x.com/FiniYang/status/2129293127714324836) | 42,483 | [X mirror](https://teapaw.org/FiniYang/status/2129293127714324836) |
+| 6 | [冰面拉力赛](https://x.com/cfenghub/status/2129425918217338985) | 1,552 | [X mirror](https://teapaw.org/cfenghub/status/2129425918217338985) |
+| 7 | [水上飞机](https://x.com/cfenghub/status/2129356644765274295) | 868 | [X mirror](https://teapaw.org/cfenghub/status/2129356644765274295) |
+
+## 收录标准
+
+提交原帖、作品链接、模型标识证据，以及可选的提示词、运行时长和工具依赖。有数据时附指标、采样时间与来源；转载、纯观点和单纯发版转述不算案例。未经许可不要上传第三方视频、图片或代码。  
+
