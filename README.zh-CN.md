@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-现收录 41 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 42 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -46,6 +46,7 @@
 | [观看作者短片](https://www.reddit.com/r/codex/comments/1yiu3vy/i_gave_gpt63_astra_my_eiffel_tower_blend_file_and/)<br>**[埃菲尔铁塔奇幻短片](https://www.reddit.com/r/codex/comments/1yiu3vy/i_gave_gpt63_astra_my_eiffel_tower_blend_file_and/)** · 短片<br>作者交给 Codex 一个已有的 Blender 铁塔模型（此前由 Fable 5.2 制作）；Astra 为新短片编写 Python/ModernGL 渲染器。作者报告 4K 渲染约 4 分钟，不含制作时间。 | [<img src="https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/three-genre-browser-game/gameplay.png" width="390" loading="lazy" alt="Emberwatch：三种玩法的网页游戏">](https://adam.holter.com/tests/three-genre-browser-game/)<br>**[Emberwatch：三种玩法的网页游戏](https://adam.holter.com/tests/three-genre-browser-game/)** · 网页游戏<br>Adam Holter 的一轮 Codex 实测：将塔防、建城和生存动作做成同一个游戏。作者公开原始输出与展示前两波的实玩录像。 |
 | [<img src="https://kingy.ai/wp-content/uploads/astra-wire-20261211-b571987b2e/2-145.png" width="390" loading="lazy" alt="Blender 广告转竖屏">](https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/)<br>**[Blender 广告转竖屏](https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/)** · 实测<br>Astra 写脚本，作者用 Blender 渲染。三版都通过 18 项检查，但因简报没指定朝向，有两版方向正好相反。 | [<img src="https://kingy.ai/wp-content/uploads/astra-parcel-20261211-8f3d2c8ef9/at180.png" width="390" loading="lazy" alt="从游戏录像定位缺陷">](https://kingy.ai/blog/gpt-6-3-astra-video-vs-screenshots/)<br>**[从游戏录像定位缺陷](https://kingy.ai/blog/gpt-6-3-astra-video-vs-screenshots/)** · 实测<br>在同一个小游戏的实测中，视频和每秒一帧的截图都识别出 4 个缺陷；视频有 4 个起点定位在一秒内，截图是 3 个。 |
 | [<img src="https://games.tslop.org/slopwater/thumb.webp" width="390" loading="lazy" alt="Slopwater：潜艇探索">](https://x.com/theo/status/2131472985521607127)<br>**[Slopwater：潜艇探索](https://x.com/theo/status/2131472985521607127)** · 网页游戏<br>Theo 用 Astra 6.3 做的潜艇探索游戏，延续了此前 Fishslop 的实验。<br>[试玩](https://games.tslop.org/slopwater/) |  [<img src="https://news.sulat.com/wp-content/uploads/2026/12/codex-persistent-mode-camera-parts-labelled.jpg" width="390" loading="lazy" alt="可操作的 3D 旁轴相机">](https://news.sulat.com/2026/12/12/astra-vibe-check/#prototyping-in-codex)<br>**[可操作的 3D 旁轴相机](https://news.sulat.com/2026/12/12/astra-vibe-check/#prototyping-in-codex)** · 交互原型<br>JP Caparas 的原创 Codex 实测。25 分钟持续模式原型带可开合后盖、可调光圈和连动的快门计数器；同页展示约两分钟的普通模式版本。 |
+| [<img src="https://kingy.ai/wp-content/uploads/astra-mothlight-20261211-e05cd5c3e6/view-1.jpg" width="390" loading="lazy" alt="Mothlight 网页跳台游戏">](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight)<br>**[Mothlight：三个可试玩版本](https://kingy.ai/blog/gpt-6-3-astra-game-development-test/#play-the-three-versions-of-mothlight)** · 网页游戏<br>Kingy Labs 用 Codex 的 GPT-6.3 Astra High 按同一需求独立生成三版，每版不到 11 分钟。作者修正了测试逻辑，未改游戏代码，三版均通过 17 项检查。 | |
 
 ## 热度榜
 
