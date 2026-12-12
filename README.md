@@ -4,7 +4,7 @@
 
 **A live, continuously updated collection of GPT‑6.3 Astra demos.** We add noteworthy examples as we find them during launch week.
 
-The collection includes 47 sourced demos and pre-launch examples, with an emphasis on original X posts. Independent, link-only, and not a benchmark.
+The collection includes 48 sourced demos and pre-launch examples, with an emphasis on original X posts. Independent, link-only, and not a benchmark.
 
 [Official launch](https://openai.com/index/introducing-gpt-6-3-astra/) · [Search on X](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -38,6 +38,7 @@ First-party posts with distinct artifacts; model version as reported by the crea
 
 | | |
 | --- | --- |
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg" width="390" loading="lazy" alt="Forest drive from a custom renderer">](https://x.com/dkundel/status/2131537806073684464)<br>**[Forest drive from a custom renderer](https://x.com/dkundel/status/2131537806073684464)** · Code-rendered film<br>OpenAI's Dominik Kundel reports one Persistent prompt with a six-hour budget to write a C++ GPU renderer from scratch and output a 40-second forest drive. The budget is not a measured runtime. | |
 | [<img src="https://media.claude-motion.com/gallery/gpt63-2131480908460957867-hd.jpg" width="390" loading="lazy" alt="Paris Métro simulator">](https://x.com/Dimillian/status/2131480908460957867)<br>**[Paris Métro simulator](https://x.com/Dimillian/status/2131480908460957867)** · 3D simulator<br>OpenAI's Thomas Ricouard reports building most of a 1:1 metro simulator in one Persistent run. Uses live data; ride as a passenger or drive the train.<br>[Playable demo](https://metro-paris-simulator.openai.chatgpt.site/) · Preview from the author's demo footage. | [<img src="https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/forest-studio.webp" width="390" loading="lazy" alt="TreeGen Studio">](https://x.com/SamGCoder/status/2131500954109489213)<br>**[TreeGen Studio](https://x.com/SamGCoder/status/2131500954109489213)** · Browser tool<br>SamG reports an initial 40-minute build with 16 species, procedural PBR textures and GLB export. The open-source editor has since grown; the author's screenshot shows a later build.<br>[Editor](https://samg-coder.github.io/ProcThreeTree/) · [Source code](https://github.com/SamG-Coder/ProcThreeTree) |
 | [Watch original demo](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)<br>**[Rural Village](https://www.reddit.com/r/codex/comments/1yiouby/astra_63_max_rural_village/)** · 3D<br>The creator rebuilt an earlier village scene with Astra 6.3 Max and posted a new video alongside the project path.<br>[Code linked by creator](https://github.com/octopus7/AstraEffort/tree/main/Astra63/rustgame) · [Production log](https://github.com/octopus7/AstraEffort/blob/main/Astra63/rustgame/docs/PROMPTS.md#english) | [Watch original demo](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)<br>**[A walking character from one image](https://www.reddit.com/r/PakGameDev/comments/1yir193/i_think_we_are_actually_cooked_this_time/)** · 3D animation<br>A Unity developer shared their own render, turning one image into a walking 3D character with generated sound effects. |
 | [<img src="https://i.ytimg.com/vi/YKcLk_Ly9E4/hqdefault.jpg" width="390" loading="lazy" alt="The Game the Box Promised">](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)<br>**[The Game the Box Promised](https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/)** · Browser game<br>A creator used an old Mega Man box illustration as the brief for an original browser game featuring Vern Hollis.<br>[Play](https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html) | |
@@ -60,6 +61,7 @@ Snapshot collected **2026-12-12 UTC**. Rankings use original-post views within e
 | # | Original | X views | Snapshot |
 |---:|---|---:|---|
 | 1 | [Slopwater](https://x.com/theo/status/2131472985521607127) | 482,903 | [X mirror, Dec 12 UTC](https://www.xitter.cf/theo/status/2131472985521607127) |
+| 2 | [Forest drive from a custom renderer](https://x.com/dkundel/status/2131537806073684464) | 41,329 | [X mirror, Dec 12 UTC](https://teapawt.org/dkundel/status/2131537806073684464?a=OHQo72tWEd-sbIH_ZOY&s=46) |
 
 ### YouTube demos with view counts
 
