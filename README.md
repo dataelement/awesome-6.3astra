@@ -4,7 +4,7 @@
 
 **A live, continuously updated collection of GPT‑6.3 Astra demos.** We add noteworthy examples as we find them during launch week.
 
-The collection includes 39 sourced demos and pre-launch examples, with an emphasis on original X posts. Independent, link-only, and not a benchmark.
+The collection includes 40 sourced demos and pre-launch examples, with an emphasis on original X posts. Independent, link-only, and not a benchmark.
 
 [Official launch](https://openai.com/index/introducing-gpt-6-3-astra/) · [Search on X](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -45,10 +45,17 @@ First-party posts with distinct artifacts; model version as reported by the crea
 | [<img src="https://i.ytimg.com/vi/KBvXCKVskD0/hqdefault.jpg" width="390" loading="lazy" alt="Turntable ad: Astra vs. Fable">](https://www.youtube.com/watch?v=KBvXCKVskD0&t=270s)<br>**[Turntable ad: Astra vs. Fable](https://www.youtube.com/watch?v=KBvXCKVskD0&t=270s)** · Blender<br>At 4:30 Lukas Margerie shows his 15-second ads for a fictional turntable brand side by side. The linked segment is his own test, not the launch recap. | |
 | [Watch the creator’s film](https://www.reddit.com/r/codex/comments/1yiu3vy/i_gave_gpt63_astra_my_eiffel_tower_blend_file_and/)<br>**[Eiffel Tower fantasy short](https://www.reddit.com/r/codex/comments/1yiu3vy/i_gave_gpt63_astra_my_eiffel_tower_blend_file_and/)** · Film<br>The artist supplied an existing Blender tower made with Fable 5.2. Astra wrote a Python/ModernGL renderer for a new film. The artist reports about 4 minutes to render in 4K, excluding production time. | [<img src="https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/three-genre-browser-game/gameplay.png" width="390" loading="lazy" alt="Emberwatch: three-genre browser game">](https://adam.holter.com/tests/three-genre-browser-game/)<br>**[Emberwatch: three-genre browser game](https://adam.holter.com/tests/three-genre-browser-game/)** · Browser game<br>Adam Holter's single Codex run combined tower defense, town building, and survival action. The author shares the original output and footage from the first two waves. |
 | [<img src="https://kingy.ai/wp-content/uploads/astra-wire-20261211-b571987b2e/2-145.png" width="390" loading="lazy" alt="Reframe a Blender ad for portrait">](https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/)<br>**[Reframe a Blender ad for portrait](https://kingy.ai/blog/gpt-6-3-astra-blender-portrait-shot-test/)** · Hands-on test<br>Astra wrote the scripts; the authors rendered them in Blender. All three takes passed 18 checks, yet two pointed in opposite directions because the brief left orientation open. | [<img src="https://kingy.ai/wp-content/uploads/astra-parcel-20261211-8f3d2c8ef9/at180.png" width="390" loading="lazy" alt="Diagnose game logic from video">](https://kingy.ai/blog/gpt-6-3-astra-video-vs-screenshots/)<br>**[Diagnose game logic from video](https://kingy.ai/blog/gpt-6-3-astra-video-vs-screenshots/)** · Hands-on test<br>On one small game, both video and one-frame-per-second screenshots surfaced all four defects. Video dated all four onsets within one second; stills dated three. |
+| [<img src="https://games.tslop.org/slopwater/thumb.webp" width="390" loading="lazy" alt="Slopwater: submarine exploration">](https://x.com/theo/status/2131472985521607127)<br>**[Slopwater: submarine exploration](https://x.com/theo/status/2131472985521607127)** · Browser game<br>Theo’s Astra 6.3 submarine exploration game, a follow-on to his Fishslop experiment.<br>[Play](https://games.tslop.org/slopwater/) | |
 
 ## Popularity
 
 Snapshot collected **2026-12-12 UTC**. Rankings use original-post views within each platform. X counts are historical snapshots from different times, not live rankings. Missing counts are not zero; reposts are not included.
+
+### X · Release and creator demos with view counts
+
+| # | Original | X views | Snapshot |
+|---:|---|---:|---|
+| 1 | [Slopwater](https://x.com/theo/status/2131472985521607127) | 482,903 | [X mirror, Dec 12 UTC](https://www.xitter.cf/theo/status/2131472985521607127) |
 
 ### YouTube demos with view counts
 
