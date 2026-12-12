@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-现收录 51 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 52 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -38,6 +38,7 @@
 
 | | |
 | --- | --- |
+| [<img src="https://pbs.twimg.com/amplify_video_thumb/2131508721465663488/img/hm9Z33VnQKuHIhrU.jpg" width="390" loading="lazy" alt="海洋生态模拟器">](https://x.com/pter/status/2131511624758669562)<br>**[海洋生态模拟器](https://x.com/pter/status/2131511624758669562)** · 模拟<br>Peter Vidani 称用 Astra 花了一周搭建海洋模拟器。视频展示水下生态；据作者介绍，玩家能操控生物，现实 1 小时对应模拟世界 1 个月。未独立验证。 | |
 | [<img src="https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-lantern-harbour-game-comparison.png" width="390" loading="lazy" alt="Lantern Harbour：六模型游戏实测">](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#a-whole-game-in-one-file)<br>**[Lantern Harbour：六模型游戏实测](https://news.sulat.com/2026/12/12/gpt-6-3-astra/#a-whole-game-in-one-file)** · 实测<br>JP Caparas 用同一提示测试六款模型。Astra 生成单文件划船游戏，含 45 秒倒计时；配图为作者实测的六版对比。 | [<img src="https://patch.gg/api/cards/block/blendi/the-wandering-house?v=1308ba2dc2ddb949" width="390" loading="lazy" alt="The Wandering House：会走路的小屋">](https://patch.gg/blendi/the-wandering-house)<br>**[The Wandering House：会走路的小屋](https://x.com/BlendiByl/status/2131625330167402954)** · 3D 网页演示<br>Blendi 称用一条提示做出一座长着四条机械腿的小屋，既能驾驶，也能走进屋里探索。<br>[演示与源码](https://patch.gg/blendi/the-wandering-house) |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg" width="390" loading="lazy" alt="自研渲染器生成林间驾车短片">](https://x.com/dkundel/status/2131537806073684464)<br>**[自研渲染器生成林间驾车短片](https://x.com/dkundel/status/2131537806073684464)** · 程序化短片<br>OpenAI 的 Dominik Kundel 称，一条提示配合 Persistent 模式和 6 小时时间预算，从零写 C++ GPU 渲染器，输出 40 秒林间驾车短片；6 小时是预算，不是实测耗时。 | [<img src="https://100mini.com/showcase/sunwind-ride.jpg" width="390" loading="lazy" alt="Sunwind 自行车世界">](https://x.com/TokenGremlin/status/2131553197080576035)<br>**[Sunwind 自行车世界](https://x.com/TokenGremlin/status/2131553197080576035)** · 网页游戏<br>Token Gremlin 称用 Astra 花 1 小时 11 分钟完成了这个 3D 骑行世界，只有一个 HTML 文件，不用外部素材。<br>[试玩](https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/) · [实机截图：100mini](https://100mini.com/showcase/sunwind) |
 | [<img src="https://media.claude-motion.com/gallery/gpt63-2131480908460957867-hd.jpg" width="390" loading="lazy" alt="巴黎地铁模拟器">](https://x.com/Dimillian/status/2131480908460957867)<br>**[巴黎地铁模拟器](https://x.com/Dimillian/status/2131480908460957867)** · 3D 模拟<br>OpenAI 的 Thomas Ricouard 称，主要用一次 Persistent 运行完成 1:1 巴黎地铁模拟器。接入实时数据，可乘车，也可开车。<br>[在线试玩](https://metro-paris-simulator.openai.chatgpt.site/) · 配图取自作者演示画面。 | [<img src="https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/forest-studio.webp" width="390" loading="lazy" alt="TreeGen Studio 植被编辑器">](https://x.com/SamGCoder/status/2131500954109489213)<br>**[TreeGen Studio 植被编辑器](https://x.com/SamGCoder/status/2131500954109489213)** · 网页工具<br>SamG 称初版约 40 分钟，含 16 种树木、程序化 PBR 纹理和 GLB 导出。开源编辑器此后继续扩展，配图来自作者后续版本。<br>[在线编辑器](https://samg-coder.github.io/ProcThreeTree/) · [源代码](https://github.com/SamG-Coder/ProcThreeTree) |
