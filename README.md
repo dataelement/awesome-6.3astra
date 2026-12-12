@@ -5,33 +5,6 @@
 
 [OpenAI 发布页 / Official launch](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索 / Search on X](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
-## 热度榜 / Popularity
-
-采集日期 / Collected: **2026-12-12 UTC**. 先按可复核的原帖浏览量降序；早期历史快照和镜像可能滞后、采样时点不同，不代表实时排名。没有可靠数字的案例不填零、不强行排序。X 与 YouTube 分榜；不把转载互动累加到原帖。  
-Descending by sourced original-post views within each platform. X counts are mixed historical snapshots, not live or directly comparable across timestamps. Unavailable is not zero.
-
-### X · 有数字的发布前演示 / Pre-launch demos with counts
-
-**以下模型归属均未独立核实 / Model attribution is unverified for every entry below.**
-
-| # | 原帖 / Original | X views | 快照来源 / Snapshot |
-|---:|---|---:|---|
-| 1 | [发布前双模型输出对比 / Pre-launch two-model comparison](https://x.com/N1njaCodex/status/2129369655806713966) | 290,425 | [CellCog, Dec 6 15:02 UTC](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) |
-| 2 | [《天气之子》场景 / Weathering with You scene](https://x.com/mylesBaiM/status/2129258230702583829) | 210,055 | [X mirror](https://teapaw.org/mylesBaiM/status/2129258230702583829) |
-| 3 | [风暴海难动画 / Storm shipwreck animation](https://x.com/VeknQAQ/status/2129237918854303820) | 164,822 | [CellCog, Dec 6 snapshot](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) |
-| 4 | [行星发动机与地下城 / Planetary engine and underground city](https://x.com/FiniYang/status/2129403453516423182) | 53,755 | [X mirror](https://teapaw.org/FiniYang/status/2129403453516423182) |
-| 5 | [黑洞与库珀空间站 / Interstellar black hole and Cooper Station](https://x.com/FiniYang/status/2129293127714324836) | 42,483 | [X mirror](https://teapaw.org/FiniYang/status/2129293127714324836) |
-| 6 | [冰面拉力赛 / Ice rally](https://x.com/cfenghub/status/2129425918217338985) | 1,552 | [X mirror](https://teapaw.org/cfenghub/status/2129425918217338985) |
-| 7 | [水上飞机 / Seaplane on a lake](https://x.com/cfenghub/status/2129356644765274295) | 868 | [X mirror](https://teapaw.org/cfenghub/status/2129356644765274295) |
-
-### YouTube · 可核实的样本 / Demos with counts
-
-| # | 视频 / Video | YouTube views |
-|---:|---|---:|
-| 1 | [Launch film](https://www.youtube.com/watch?v=i-dwTuumiPA) | 5,065 |
-| 2 | [Ramp physics puzzle](https://www.youtube.com/watch?v=w8gtRpm40QA) | 1,641 |
-| 3 | [Underwater recording to playable game](https://www.youtube.com/watch?v=U24X6HmpkJo) | 535 |
-
 ## 正式案例目录 / Release and creator examples
 
 官方案例来自 OpenAI 发布或合作方材料。创作者标签表示作者自述，不表示我们独立复跑了构建。没有可比 X 数据的条目不参加 X 榜。  
@@ -58,6 +31,19 @@ Official entries come from release materials; creator entries reflect self-repor
 - **[Fin Voice 发音质检 / Fin Voice pronunciation QA](https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence)** · 企业 / Business<br>合作方称二选一测试中 215 段音频有 204 段与人工判断一致，并非通用语音准确率。 / Partner reports 204/215 agreement with humans in a two-choice test; not a general speech-accuracy claim.
 
 
+## 热度榜 / Popularity
+
+采集日期 / Collected: **2026-12-12 UTC**. 先按可复核的原帖浏览量降序；早期历史快照和镜像可能滞后、采样时点不同，不代表实时排名。没有可靠数字的案例不填零、不强行排序。X 与 YouTube 分榜；不把转载互动累加到原帖。  
+Descending by sourced original-post views within each platform. X counts are mixed historical snapshots, not live or directly comparable across timestamps. Unavailable is not zero.
+
+### YouTube · 可核实的样本 / Demos with counts
+
+| # | 视频 / Video | YouTube views |
+|---:|---|---:|
+| 1 | [Launch film](https://www.youtube.com/watch?v=i-dwTuumiPA) | 5,065 |
+| 2 | [Ramp physics puzzle](https://www.youtube.com/watch?v=w8gtRpm40QA) | 1,641 |
+| 3 | [Underwater recording to playable game](https://www.youtube.com/watch?v=U24X6HmpkJo) | 535 |
+
 ## 发布前 / Pre-launch archive
 
 这些作品值得看，但后续正式发布不能倒推当时的路由。/ Interesting artifacts, not retroactive confirmation of earlier routing.
@@ -69,6 +55,19 @@ Official entries come from release materials; creator entries reflect self-repor
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129292702558699521/img/Il57qVeiU0esjeng.jpg" width="390" loading="lazy" alt="黑洞与库珀空间站">](https://x.com/FiniYang/status/2129293127714324836)<br>**[黑洞与库珀空间站 / Interstellar black hole and Cooper Station](https://x.com/FiniYang/status/2129293127714324836)** · 3D<br>作者展示 38 秒动画和代码生成配乐。 / Creator shows a 38-second animation with code-generated music.<br>[素材 / Source](https://teapaw.org/FiniYang/status/2129293127714324836) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129349512040747008/img/vQ4z98adBS11EPnY.jpg" width="390" loading="lazy" alt="冰面拉力赛">](https://x.com/cfenghub/status/2129425918217338985)<br>**[冰面拉力赛 / Ice rally](https://x.com/cfenghub/status/2129425918217338985)** · 3D / Three.js<br>车灯、雪雾和冰面倒影的同题对照。 / Same-prompt comparison featuring headlights, snow haze, and ice reflections.<br>[素材 / Source](https://teapaw.org/cfenghub/status/2129425918217338985) |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129234435404902400/img/2BUSsnwb2OFGl1rz.jpg" width="390" loading="lazy" alt="水上飞机">](https://x.com/cfenghub/status/2129356644765274295)<br>**[水上飞机 / Seaplane on a lake](https://x.com/cfenghub/status/2129356644765274295)** · 3D / Three.js<br>对比湖面倒影和晨雾；作者提示可能是动态路由。 / Reflection and morning mist comparison; creator explicitly notes routing uncertainty.<br>[素材 / Source](https://teapaw.org/cfenghub/status/2129356644765274295) | [<img src="https://pbs.twimg.com/amplify_video_thumb/2129576405319172096/img/Y0nUuVDPhMd4SoB-.jpg" width="390" loading="lazy" alt="纯代码视觉动画">](https://x.com/chetaslua/status/2129585196194582997)<br>**[纯代码视觉动画 / Code-rendered animation](https://x.com/chetaslua/status/2129585196194582997)** · 3D<br>作者称画面由代码生成，声音用外部素材。 / Creator reports code-generated visuals and external audio. |
 
+### X · 有数字的发布前演示 / Pre-launch demos with counts
+
+**以下模型归属均未独立核实 / Model attribution is unverified for every entry below.**
+
+| # | 原帖 / Original | X views | 快照来源 / Snapshot |
+|---:|---|---:|---|
+| 1 | [发布前双模型输出对比 / Pre-launch two-model comparison](https://x.com/N1njaCodex/status/2129369655806713966) | 290,425 | [CellCog, Dec 6 15:02 UTC](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) |
+| 2 | [《天气之子》场景 / Weathering with You scene](https://x.com/mylesBaiM/status/2129258230702583829) | 210,055 | [X mirror](https://teapaw.org/mylesBaiM/status/2129258230702583829) |
+| 3 | [风暴海难动画 / Storm shipwreck animation](https://x.com/VeknQAQ/status/2129237918854303820) | 164,822 | [CellCog, Dec 6 snapshot](https://cellcog.ai/blog/gpt-6-3-astra-release-date/) |
+| 4 | [行星发动机与地下城 / Planetary engine and underground city](https://x.com/FiniYang/status/2129403453516423182) | 53,755 | [X mirror](https://teapaw.org/FiniYang/status/2129403453516423182) |
+| 5 | [黑洞与库珀空间站 / Interstellar black hole and Cooper Station](https://x.com/FiniYang/status/2129293127714324836) | 42,483 | [X mirror](https://teapaw.org/FiniYang/status/2129293127714324836) |
+| 6 | [冰面拉力赛 / Ice rally](https://x.com/cfenghub/status/2129425918217338985) | 1,552 | [X mirror](https://teapaw.org/cfenghub/status/2129425918217338985) |
+| 7 | [水上飞机 / Seaplane on a lake](https://x.com/cfenghub/status/2129356644765274295) | 868 | [X mirror](https://teapaw.org/cfenghub/status/2129356644765274295) |
 
 ## 收录标准 / Contributing
 
