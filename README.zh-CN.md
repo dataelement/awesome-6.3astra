@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-现收录 35 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 37 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -43,6 +43,7 @@
 | [<img src="https://i.ytimg.com/vi/9Po8TjqUbg8/hqdefault.jpg" width="390" loading="lazy" alt="Astra Boy：空中赛道">](https://x.com/fal/status/2131547952401309803)<br>**[Astra Boy：空中赛道](https://x.com/fal/status/2131547952401309803)** · 网页游戏<br>fal 展示用 Codex 和 fal MCP 生成概念图，再在 Blender 中建模、绑定并制作角色动画。试玩版可飞越八道光门。<br>[试玩](https://astraboy-sky-circuit.vercel.app/) | [观看作者原始演示（含快速闪烁）](https://www.reddit.com/r/OpenAI/comments/1yit6ab/mr_astra_created_in_5_minutes_using_astra_63s/)<br>**[Mr. Astra](https://www.reddit.com/r/OpenAI/comments/1yit6ab/mr_astra_created_in_5_minutes_using_astra_63s/)** · 动画短片<br>作者称用 Work 模式和云端 Blender 制作 32 秒短片，反复生成后让模型剪合，全程约 10 分钟，未在外部编辑。 |
 | [查看源码](https://github.com/kuurenu/pelican-bike-astra63)<br>**[鹈鹕邮差：珊瑚岛](https://github.com/kuurenu/pelican-bike-astra63)** · 网页游戏<br>Three.js 自行车游戏：一圈 502 米，收集 12 封信。作者披露使用 GPT‑6.3 Astra Max，并公开了源码、提示词和浏览器检查。 | [<img src="https://raw.githubusercontent.com/akashp1712/astra-voice-eval/main/assets/eval-dimensions.png" width="390" loading="lazy" alt="听录音做客服质检">](https://github.com/akashp1712/astra-voice-eval)<br>**[听录音做客服质检](https://github.com/akashp1712/astra-voice-eval)** · 开发工具<br>用录音识别抢话、冷场和语气问题，并输出时间码。内置示例报告为预置内容，不调用 API。 |
 | [<img src="https://i.ytimg.com/vi/KBvXCKVskD0/hqdefault.jpg" width="390" loading="lazy" alt="唱片机广告：Astra 对比 Fable">](https://www.youtube.com/watch?v=KBvXCKVskD0&t=270s)<br>**[唱片机广告：Astra 对比 Fable](https://www.youtube.com/watch?v=KBvXCKVskD0&t=270s)** · Blender<br>从 4:30 看 Lukas Margerie 为虚构唱片机品牌做的 15 秒短片对照；链接直达他的实测，不是前面的发布回顾。 | |
+| [观看作者短片](https://www.reddit.com/r/codex/comments/1yiu3vy/i_gave_gpt63_astra_my_eiffel_tower_blend_file_and/)<br>**[埃菲尔铁塔奇幻短片](https://www.reddit.com/r/codex/comments/1yiu3vy/i_gave_gpt63_astra_my_eiffel_tower_blend_file_and/)** · 短片<br>作者交给 Codex 一个已有的 Blender 铁塔模型（此前由 Fable 5.2 制作）；Astra 为新短片编写 Python/ModernGL 渲染器。作者报告 4K 渲染约 4 分钟，不含制作时间。 | [<img src="https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/three-genre-browser-game/gameplay.png" width="390" loading="lazy" alt="Emberwatch：三种玩法的网页游戏">](https://adam.holter.com/tests/three-genre-browser-game/)<br>**[Emberwatch：三种玩法的网页游戏](https://adam.holter.com/tests/three-genre-browser-game/)** · 网页游戏<br>Adam Holter 的一轮 Codex 实测：将塔防、建城和生存动作做成同一个游戏。作者公开原始输出与展示前两波的实玩录像。 |
 
 ## 热度榜
 
