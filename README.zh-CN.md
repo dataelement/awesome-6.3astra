@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-现收录 65 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 66 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -38,6 +38,7 @@
 
 | | |
 | --- | --- |
+| [<img src="https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/shopping-preview.jpg" width="390" loading="lazy" alt="Opensky 在 Linux 上的语音操控演示">](https://github.com/saadkamal/opensky#shopping-by-voice)<br>**[Opensky：桌面语音 Agent](https://github.com/saadkamal/opensky)** · 桌面自动化<br>Saad Kamal 用 Codex 和 GPT‑6.3 Astra 构建了这个 MIT 开源应用，支持 macOS、Windows 和 Linux。Linux 演示也实际使用了 Astra Fast：查相机评论，在结账前停止。实跑 73 秒，成片剪为 33 秒。<br>[作者演示](https://github.com/saadkamal/opensky#shopping-by-voice) · [下载版本](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) | |
 | [<img src="https://dream.hello.cx/build-guide/frames/01-lune.webp" width="390" loading="lazy" alt="LUNE：雨后街道上方的青色光环">](https://dream.hello.cx/build-guide/)<br>**[LUNE：一条可以走进去的梦境街道](https://dream.hello.cx/build-guide/)** · 浏览器 3D<br>CX 用 Codex 和 GPT‑6.3 Astra 把五张插画和一段文字变成一条可步行探索的 Three.js 街道。制作手记把原始插画与实际渲染并排展示，还附有起步提示词和灯光对照。作者称在多个工具中迭代了约 150 轮，概念图来自 Midjourney，旁白由 ElevenLabs 生成。<br>[作者原帖](https://www.reddit.com/r/ChatGPT/comments/1ykq08o/i_built_an_interactive_3d_world_that_runs_in/) · [在线演示 · 需 WebGL 2](https://dream.hello.cx/) | |
 | [<img src="https://images.flaviocopes.com/gpt-6-3-astra/drum-63.webp?v=4b2e383c" width="390" loading="lazy" alt="网页鼓机实机截图，含走步灯和波形">](https://flaviocopes.com/gpt-6-3-astra/#1-browser-drum-machine-pulse-16-vs-rhythm-unit)<br>**[Pulse-16 网页鼓机](https://flaviocopes.com/gpt-6-3-astra/#1-browser-drum-machine-pulse-16-vs-rhythm-unit)** · Web Audio<br>Flavio Copes 用同一条提示词，让 Astra 6.3 和 6.2 各做一台独立运行的 16 步网页鼓机。6.3 版有实时波形和节拍指示灯，作者展示了两版对照。 | |
 | [<img src="https://pbs.twimg.com/amplify_video_thumb/2131513622597890048/img/wU_D1kxWik3LcG82.jpg" width="390" loading="lazy" alt="把 Jimi Hendrix 的《Little Wing》做成吉他课">](https://x.com/gakonst/status/2131513729556815971)<br>**[把 Jimi Hendrix 的《Little Wing》做成吉他课](https://x.com/gakonst/status/2131513729556815971)** · 视频理解<br>Georgios Konstantopoulos 称用 GPT‑6.3 Astra 把现场演出做成同步教学视频，配有六线谱、指法建议和技巧标注。未独立验证转录准确性。 | [<img src="https://thorstenmeyerai.com/wp-content/uploads/2026/12/astra-airfolio-interactive-view-a.webp" width="390" loading="lazy" alt="Airfolio：三座城市与 56 种版画风格">](https://thorstenmeyerai.com/reality-check/astra-airfolio-one-prompt/)<br>**[Airfolio：三座城市与 56 种版画风格](https://thorstenmeyerai.com/reality-check/astra-airfolio-one-prompt/)** · 网页演示<br>Thorsten Meyer 称用一条任务和参考演示截图，让 GPT‑6.3 Astra 重新做出一款网页飞行体验。可飞越巴黎、伦敦和纽约，用分割滑杆在同一视角比较版画风格。<br>[打开演示](https://thorstenmeyerai.com/airfolio/) |
