@@ -4,7 +4,7 @@
 
 **这是一个持续更新的 GPT‑6.3 Astra 案例库。** 发布首周持续收录值得看的作品，有新案例就更新。
 
-现收录 66 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
+现收录 68 个有公开出处的案例与发布前演示，以 X 原帖为主。非官方，不转载媒体文件，不是性能基准。
 
 [OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/) · [X 案例搜索](https://x.com/search?q=%22GPT-6.3%20Astra%22%20filter%3Amedia&src=typed_query&f=top)
 
@@ -38,6 +38,7 @@
 
 | | |
 | --- | --- |
+| [<img src="https://external-preview.redd.it/i-built-an-absurdly-ssssatisfying-hydraulic-press-game-with-v0-Y2VnMm1hb2FqeTdpMXHYb5hciZ1khMkfg4-3AwZ9xbQB-aTWN7xPFE-br9de.png?auto=webp&amp;crop=smart&amp;format=pjpg&amp;s=286409d37b34e50615d0743174cda42bfd888c1f&amp;width=640" width="390" loading="lazy" alt="作者演示中的液压机">](https://www.reddit.com/r/codex/comments/1ymfvf1/i_built_an_absurdly_ssssatisfying_hydraulic_press/)<br>**[Crush It All：液压机模拟游戏](https://www.reddit.com/r/codex/comments/1ymfvf1/i_built_an_absurdly_ssssatisfying_hydraulic_press/)** · 浏览器游戏<br>作者披露用 Codex 的 GPT‑6.3 Astra 制作了 200 个物件和 12 种压法。试玩后砍掉一半关卡，并选用浏览器实时变形，而不是预烘焙模型。<br>[试玩](https://crushitall.pages.dev/) | [<img src="https://raw.githubusercontent.com/highsierralabs/Cyberpunk_alleyway_market/main/docs/screenshots/lane.jpg" width="390" loading="lazy" alt="Mercury Lane 招牌下的雨中夜市">](https://github.com/highsierralabs/Cyberpunk_alleyway_market)<br>**[Mercury Lane：赛博朋克夜市](https://github.com/highsierralabs/Cyberpunk_alleyway_market)** · Blender 短片<br>High Sierra Labs 披露用 Codex 的 GPT‑6.3 Astra 制作 90 秒短片和可编辑 Blender 场景，场景有 14 个摊位和 57 个人物；Claude Code 参与复核。<br>[制作手记](https://github.com/highsierralabs/Cyberpunk_alleyway_market/blob/main/docs/BUILD.md) |
 | [<img src="https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/shopping-preview.jpg" width="390" loading="lazy" alt="Opensky 在 Linux 上的语音操控演示">](https://github.com/saadkamal/opensky#shopping-by-voice)<br>**[Opensky：桌面语音 Agent](https://github.com/saadkamal/opensky)** · 桌面自动化<br>Saad Kamal 用 Codex 和 GPT‑6.3 Astra 构建了这个 MIT 开源应用，支持 macOS、Windows 和 Linux。Linux 演示也实际使用了 Astra Fast：查相机评论，在结账前停止。实跑 73 秒，成片剪为 33 秒。<br>[作者演示](https://github.com/saadkamal/opensky#shopping-by-voice) · [下载版本](https://github.com/saadkamal/opensky/releases/tag/v0.7.0) | |
 | [<img src="https://dream.hello.cx/build-guide/frames/01-lune.webp" width="390" loading="lazy" alt="LUNE：雨后街道上方的青色光环">](https://dream.hello.cx/build-guide/)<br>**[LUNE：一条可以走进去的梦境街道](https://dream.hello.cx/build-guide/)** · 浏览器 3D<br>CX 用 Codex 和 GPT‑6.3 Astra 把五张插画和一段文字变成一条可步行探索的 Three.js 街道。制作手记把原始插画与实际渲染并排展示，还附有起步提示词和灯光对照。作者称在多个工具中迭代了约 150 轮，概念图来自 Midjourney，旁白由 ElevenLabs 生成。<br>[作者原帖](https://www.reddit.com/r/ChatGPT/comments/1ykq08o/i_built_an_interactive_3d_world_that_runs_in/) · [在线演示 · 需 WebGL 2](https://dream.hello.cx/) | |
 | [<img src="https://images.flaviocopes.com/gpt-6-3-astra/drum-63.webp?v=4b2e383c" width="390" loading="lazy" alt="网页鼓机实机截图，含走步灯和波形">](https://flaviocopes.com/gpt-6-3-astra/#1-browser-drum-machine-pulse-16-vs-rhythm-unit)<br>**[Pulse-16 网页鼓机](https://flaviocopes.com/gpt-6-3-astra/#1-browser-drum-machine-pulse-16-vs-rhythm-unit)** · Web Audio<br>Flavio Copes 用同一条提示词，让 Astra 6.3 和 6.2 各做一台独立运行的 16 步网页鼓机。6.3 版有实时波形和节拍指示灯，作者展示了两版对照。 | |
@@ -112,5 +113,4 @@
 
 ## 收录标准
 
-提交原帖、作品链接、模型标识证据，以及可选的提示词、运行时长和工具依赖。有数据时附指标、采样时间与来源；转载、纯观点和单纯发版转述不算案例。未经许可不要上传第三方视频、图片或代码。  
-
+提交原帖、作品链接、模型标识证据，以及可选的提示词、运行时长和工具依赖。有数据时附指标、采样时间与来源；转载、纯观点和单纯发版转述不算案例。未经许可不要上传第三方视频、图片或代码。
